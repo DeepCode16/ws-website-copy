@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+ <link rel="stylesheet" href="css/course.css">
+  <link rel="stylesheet" href="css/coursemedia.css">
+
+
+</head>
+<body>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="courses" class="py-5 bg-light">
+  <div class="container bg-light">
+    <h2 class="text-center mb-4">Our Courses</h2>
+    <div class="row">
+
+      <!-- Course 1 -->
+       
+      <div class="col-md-4 gx-5 mb-4">
+        <div class="card h-100 shadow-sm ">
+          <img src="IMAGES/web development.jpeg" class="card-img-top" alt="Web Development">
+          <div class="card-body">
+            <h5 class="card-title">Web Development</h5>
+            <p class="card-text">Learn HTML, CSS, JavaScript, and frameworks to build responsive websites.</p>
+             <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#postModal1" onclick="showSpinner()">Read More</button>
+               
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Course 2 -->
+       
+      <div class="col-md-4  gx-5 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="IMAGES/data science.jpg" class="card-img-top" alt="Data Science">
+          <div class="card-body">
+            <h5 class="card-title">Data Science</h5>
+            <p class="card-text">Master data analysis, Python, machine learning, and visualization tools.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#postModal2" onclick="showSpinner()">Read More</button>
+
+            
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Course 3 -->
+       
+      <div class="col-md-4  gx-5 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="IMAGES/digital marketing.jpeg" class="card-img-top" alt="Digital Marketing">
+          <div class="card-body">
+            <h5 class="card-title">Digital Marketing</h5>
+            <p class="card-text">Explore SEO, social media, email marketing, and Google Ads strategies.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#postModal3" onclick="showSpinner()">Read More</button>
+
+
+</div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  
+</section>
+
+
+
+<!-- Modal--- 1 -->
+  <div class="modal fade" id="postModal1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div id="spinner" class="d-flex justify-content-center my-5">
+          <div class="spinner-border text-primary" role="status"></div>
+        </div>
+        <div id="modalContent" class="modal-body d-none">
+          <h5>Web Development</h5>
+          <p>This is where the web denvelopment post content will appear after loading.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts --1-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSpinner() {
+      document.getElementById("spinner").classList.remove("d-none");
+      document.getElementById("modalContent").classList.add("d-none");
+
+      setTimeout(() => {
+        document.getElementById("spinner").classList.add("d-none");
+        document.getElementById("modalContent").classList.remove("d-none");
+      }, 2000);
+    }
+  </script>
+
+<!-- Modal--- 2 -->
+  <div class="modal fade" id="postModal2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div id="spinner" class="d-flex justify-content-center my-5">
+          <div class="spinner-border text-primary" role="status"></div>
+        </div>
+        <div id="modalContent" class="modal-body d-none">
+          <h5>Data science</h5>
+          <p>This is where the Data Science post content will appear after loading.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts --2-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSpinner() {
+      document.getElementById("spinner").classList.remove("d-none");
+      document.getElementById("modalContent").classList.add("d-none");
+
+      setTimeout(() => {
+        document.getElementById("spinner").classList.add("d-none");
+        document.getElementById("modalContent").classList.remove("d-none");
+      }, 2000);
+    }
+  </script>
+
+<!-- Modal--- 3 -->
+  <div class="modal fade" id="postModal3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div id="spinner" class="d-flex justify-content-center my-5">
+          <div class="spinner-border text-primary" role="status"></div>
+        </div>
+        <div id="modalContent" class="modal-body d-none">
+          <h5>Digital Marketing</h5>
+          <p>This is where the Digital Marketing post content will appear after loading.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts --3-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showSpinner() {
+      document.getElementById("spinner").classList.remove("d-none");
+      document.getElementById("modalContent").classList.add("d-none");
+
+      setTimeout(() => {
+        document.getElementById("spinner").classList.add("d-none");
+        document.getElementById("modalContent").classList.remove("d-none");
+      }, 2000);
+    }
+  </script>
+
+
+
+
+
+
+
+
+
+
+<!-- 
+footer -->
+
+
+
+
+
+
+
+
+
+
+
+
+<footer id="section1">
+    <div  class="foot-panel1">
+        <a href="/WSBTECH/home.html" class="back-to-top">Back </a>
+    </div>
+    <div class="foot-panel2">
+        <ul>
+            <p>Get to Know Us</p>
+           <a> About WSBTECH</a>
+            <a>Careers</a>
+            <a>Press Releases</a>
+             <a>Amazon Science</a>
+        </ul>
+
+
+
+        <ul>
+            <p>Connect with Us</p>
+          <a> Facebook</a>
+           <a>Twitter</a>
+            <a>Instagram</a>
+        </ul>
+
+
+
+
+        <ul>
+            <p> Make Money With Us</p>
+           
+             <a> higher education course </a>
+               <a> under  Accelerator</a>
+                    <a>Protect and Build Your Brand</a>
+                        <a> Global education</a>
+                           <a>Supply to many course</a>
+                             <a>Become an Affiliate</a>
+                                  <a>Fulfilment by </a>
+                                   <a>Advertise Your Products</a>
+                                      <a> Pay on Merchants</a>
+
+        </ul>
+
+
+
+
+
+
+        <ul>
+            <p>Let Us Help you</p>
+          <a>Your Account</a>
+              <a>Returns Centre</a>
+              <a>Recalls and Product Safety Alerts</a>
+                <a>100% Purchase Protection</a>
+                   <a>Amazon App Download</a>
+                       <a>Help</a>
+        </ul>
+    </div>
+
+
+
+    <div class="foot-panel3 ">
+        <div class="logo-for-panel">
+            <footer class="footer ">
+        <div class="social d-flex mx-sm-5">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+             <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+        </div>
+
+            
+        </div>
+
+    </div>
+
+
+
+    <div class="foot-panel4">
+        <div class="pages">
+           <ul class="more-information"> <li><a>conditions Of Use</a>
+        <a class="pages-link">books,Art</a>
+        <a class="pages-link">& collection</a></ul>
+
+
+
+
+
+           <ul class="more-information"> <a>privecy Notice</a>
+            <a class="pages-link">about</a>
+            <a class="pages-link"> information</a></ul>
+
+
+
+            <ul class="more-information" ><a>Your Ads Privacy Choices</a>
+            
+            <a class="pages-link"> secure</a>
+            <a class="pages-link">& choose</a></ul>
+           
+        </div>
+
+
+        <div class="copyright">
+            Conditions of Use & Sale
+              Privacy Notice
+              Interest-Based Ads
+© 1996-2025, Amazon.com, Inc. or its affiliates</div>
+    </div> 
+</footer>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+
+
+            </body>
+</html>
